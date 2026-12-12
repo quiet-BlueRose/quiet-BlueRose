@@ -6,13 +6,7 @@
 
 
                      
-                                      <p align="left">
-  <img width="118" height="167" src="PASTE-FIRST-GIF-LINK-HERE">
-</p>
-
-<p align="right">
-  <img width="118" height="167" src="PASTE-SECOND-GIF-LINK-HERE">
-</p>
+                                      
 
 
 
