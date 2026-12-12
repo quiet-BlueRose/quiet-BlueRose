@@ -1,5 +1,5 @@
 
-<img width="130" height="140" alt="image" src="https://github.com/user-attachments/assets/47e0aaee-9fc4-4b91-ad84-8ed58c50cd01" />
+<img width="150" height="140" alt="image" src="https://github.com/user-attachments/assets/47e0aaee-9fc4-4b91-ad84-8ed58c50cd01" />
 
 
                
@@ -7,7 +7,7 @@
 
 
                        
-<img width="150" height="140" alt="image" src="https://github.com/user-attachments/assets/a9971a38-5cb5-4938-b722-a1e8a5be41ac" />
+<img width="130" height="140" alt="image" src="https://github.com/user-attachments/assets/a9971a38-5cb5-4938-b722-a1e8a5be41ac" />
 
  
 
