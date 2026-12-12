@@ -6,7 +6,14 @@
 
 
                      
-                                      <img width="118" height="167" alt="image" src="https://github.com/user-attachments/assets/b0288eb7-a70f-47c4-bb38-19627af36636" /> 
+                                      <p align="left">
+  <img width="118" height="167" src="PASTE-FIRST-GIF-LINK-HERE">
+</p>
+
+<p align="right">
+  <img width="118" height="167" src="PASTE-SECOND-GIF-LINK-HERE">
+</p>
+
 
 
 
