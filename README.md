@@ -1,7 +1,7 @@
 ˚.⋆꒰১ 
 <img width="160" height="140" alt="image" src="https://github.com/user-attachments/assets/43b551e7-131a-4560-befd-5b8fd4fa4ebd" />
 <img width="100" height="120" alt="image" src="https://github.com/user-attachments/assets/c764ccc3-e676-4d72-8afa-ea1ff096a99f" />
-<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/e9844e8f-5253-4c0d-9658-de55256038c9" />
+<img width="90" height="100" alt="image" src="https://github.com/user-attachments/assets/e9844e8f-5253-4c0d-9658-de55256038c9" />
 <img width="70" height="100" alt="image" src="https://github.com/user-attachments/assets/c36daac3-a5cd-4e3b-bb4f-e5c76cada24a" />
 ໒꒱⋆.˚
 <img width="2049" height="539" alt="image" src="https://github.com/user-attachments/assets/a81eed38-8773-4ece-aa8d-91f5ea71cd07" />
