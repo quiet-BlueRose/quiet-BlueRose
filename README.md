@@ -11,6 +11,7 @@
 <img width="140" height="120" alt="image" src="https://github.com/user-attachments/assets/3d301582-948a-4689-8314-630fb22b7bd3" />
 <img width="100" height="120" alt="image" src="https://github.com/user-attachments/assets/acd51fd5-971a-46a7-944a-745996677622" />
 <img width="2060" height="532" alt="image" src="https://github.com/user-attachments/assets/080a4642-54f7-4e26-815c-ff07a5ae41fd" />
+oop forgot to say: no cannon, OC, or self insert ships (I’m not against ships or opinions just not with my skins plz :3
 <img width="118" height="167" alt="image" src="https://github.com/user-attachments/assets/dee0b636-94ea-4e03-8406-d63277486354" />
 <img width="120" height="140" alt="image" src="https://github.com/user-attachments/assets/95f2c0af-7899-48b3-b6ed-7d56c4953165" />
 <img width="110" height="130" alt="image" src="https://github.com/user-attachments/assets/ab6752bb-6f9c-4ace-99f3-08e48f9f6293" />
