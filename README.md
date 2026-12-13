@@ -12,6 +12,5 @@
 <img width="100" height="120" alt="image" src="https://github.com/user-attachments/assets/acd51fd5-971a-46a7-944a-745996677622" />
 <img width="2060" height="532" alt="image" src="https://github.com/user-attachments/assets/51c46050-4d4a-457a-8fd4-37280a062ffb" />
 <img width="3780" height="5039" alt="image" src="https://github.com/user-attachments/assets/1ea6ab52-7b97-49f1-bcf6-dc1a230501bf" />
-
-
+art by me! XD
 
