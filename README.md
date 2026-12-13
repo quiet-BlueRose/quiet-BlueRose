@@ -13,7 +13,7 @@
 <img width="2060" height="532" alt="image" src="https://github.com/user-attachments/assets/080a4642-54f7-4e26-815c-ff07a5ae41fd" />
 <img width="118" height="167" alt="image" src="https://github.com/user-attachments/assets/dee0b636-94ea-4e03-8406-d63277486354" />
 <img width="120" height="140" alt="image" src="https://github.com/user-attachments/assets/95f2c0af-7899-48b3-b6ed-7d56c4953165" />
-<img width="100" height="130" alt="image" src="https://github.com/user-attachments/assets/ab6752bb-6f9c-4ace-99f3-08e48f9f6293" />
+<img width="110" height="130" alt="image" src="https://github.com/user-attachments/assets/ab6752bb-6f9c-4ace-99f3-08e48f9f6293" />
 <img width="220" height="300" alt="image" src="https://github.com/user-attachments/assets/44610ed6-2c96-4567-b36f-8f5a46301306" />
 
 
