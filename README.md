@@ -17,7 +17,8 @@
 <img width="110" height="150" alt="image" src="https://github.com/user-attachments/assets/44610ed6-2c96-4567-b36f-8f5a46301306" />
 <img width="170" height="153" alt="image" src="https://github.com/user-attachments/assets/18e575c6-2cdf-4019-824b-1b2fe9d58887" />
 
-<img width="780" height="539" alt="image" src="https://github.com/user-attachments/assets/7d9b47a3-a72d-4649-b54b-5e0c150e3fd1" />
+<img width="3780" height="5039" alt="image" src="https://github.com/user-attachments/assets/153b94bb-5e52-49bc-b359-456fc820dcbe" />
+
 
 ORDER! ORDER!       
                           art by me! XD
