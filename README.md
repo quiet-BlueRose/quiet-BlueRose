@@ -16,7 +16,7 @@
 <img width="110" height="130" alt="image" src="https://github.com/user-attachments/assets/ab6752bb-6f9c-4ace-99f3-08e48f9f6293" />
 <img width="110" height="150" alt="image" src="https://github.com/user-attachments/assets/44610ed6-2c96-4567-b36f-8f5a46301306" />
 <img width="170" height="153" alt="image" src="https://github.com/user-attachments/assets/18e575c6-2cdf-4019-824b-1b2fe9d58887" />
- <img width="150" height="200" alt="image" src="https://github.com/user-attachments/assets/adfa132a-6f67-4f4d-8f26-dd3b3da5a945" />
+ <img width="100" height="140" alt="image" src="https://github.com/user-attachments/assets/adfa132a-6f67-4f4d-8f26-dd3b3da5a945" />
                    
 <img width="3780" height="5039" alt="image" src="https://github.com/user-attachments/assets/153b94bb-5e52-49bc-b359-456fc820dcbe" />
    art by me! XD
