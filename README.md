@@ -6,4 +6,4 @@
 ໒꒱⋆.˚
 <img width="2049" height="539" alt="image" src="https://github.com/user-attachments/assets/715f51a0-e6ef-44f3-b619-c4df635170e0" />
 <img width="169" height="171" alt="image" src="https://github.com/user-attachments/assets/96d185b7-8442-4407-b59a-300b949e4268" />
-<img width="118" height="167" alt="image" src="https://github.com/user-attachments/assets/a68e4112-23f1-4d86-8b81-c552d7864efa" />
+<img width="128" height="177" alt="image" src="https://github.com/user-attachments/assets/a68e4112-23f1-4d86-8b81-c552d7864efa" />
