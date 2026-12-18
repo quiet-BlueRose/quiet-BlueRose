@@ -5,7 +5,7 @@
 <img width="90" height="130" alt="image" src="https://github.com/user-attachments/assets/c36daac3-a5cd-4e3b-bb4f-e5c76cada24a" />
 ໒꒱⋆.˚
 <img width="2049" height="539" alt="image" src="https://github.com/user-attachments/assets/715f51a0-e6ef-44f3-b619-c4df635170e0" />
-<img width="320" height="208" alt="image" src="https://github.com/user-attachments/assets/0d5c46eb-e218-48a5-a8a3-4ca144353295" />
+<img width="540" height="405" alt="image" src="https://github.com/user-attachments/assets/3e38aea1-e37c-4d64-b58f-41f086ff5c49" />
 <img width="169" height="171" alt="image" src="https://github.com/user-attachments/assets/96d185b7-8442-4407-b59a-300b949e4268" />
 <img width="138" height="187" alt="image" src="https://github.com/user-attachments/assets/a68e4112-23f1-4d86-8b81-c552d7864efa" />
 <img width="245" height="158" alt="image" src="https://github.com/user-attachments/assets/a02c5100-0878-4de6-bb89-94db4bf13362" />
