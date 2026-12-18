@@ -4,3 +4,5 @@
 <img width="80" height="100" alt="image" src="https://github.com/user-attachments/assets/e9844e8f-5253-4c0d-9658-de55256038c9" />
 <img width="90" height="130" alt="image" src="https://github.com/user-attachments/assets/c36daac3-a5cd-4e3b-bb4f-e5c76cada24a" />
 ໒꒱⋆.˚
+<img width="2049" height="539" alt="image" src="https://github.com/user-attachments/assets/715f51a0-e6ef-44f3-b619-c4df635170e0" />
+<img width="139" height="141" alt="image" src="https://github.com/user-attachments/assets/96d185b7-8442-4407-b59a-300b949e4268" />
