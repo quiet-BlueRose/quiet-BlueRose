@@ -1,6 +1,4 @@
-  ✧˖°
-
-໒꒱⋆.˚
+  
 <img width="2049" height="539" alt="image" src="https://github.com/user-attachments/assets/715f51a0-e6ef-44f3-b619-c4df635170e0" />
 <img width="440" height="304" alt="image" src="https://github.com/user-attachments/assets/3e38aea1-e37c-4d64-b58f-41f086ff5c49" />
 <img width="169" height="171" alt="image" src="https://github.com/user-attachments/assets/96d185b7-8442-4407-b59a-300b949e4268" />
