@@ -1,6 +1,6 @@
  <img width="4846" height="821" alt="image" src="https://github.com/user-attachments/assets/c949fbfb-5ee7-414e-9141-ce468cb90fc9" /> 
 <img width="2049" height="539" alt="image" src="https://github.com/user-attachments/assets/715f51a0-e6ef-44f3-b619-c4df635170e0" />
-am currently teaching myself how to type and speak backwards (like blot) cuse I have nothing better to do O.o
+am currently teaching myself how to type and speak backwards (like blot) cuse I have nothing better to do atm 👍
 <img width="440" height="304" alt="image" src="https://github.com/user-attachments/assets/3e38aea1-e37c-4d64-b58f-41f086ff5c49" />
 <img width="169" height="171" alt="image" src="https://github.com/user-attachments/assets/96d185b7-8442-4407-b59a-300b949e4268" />
 <img width="138" height="187" alt="image" src="https://github.com/user-attachments/assets/a68e4112-23f1-4d86-8b81-c552d7864efa" />
